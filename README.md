@@ -78,7 +78,7 @@ A four-part revision series covering Module 1 (`Module_1_Core_AI_ML_and_LLMs/Med
 
 - **Module 1 Assignment** — Prompting, structured outputs, and evaluation exercises (`Module_1_Core_AI_ML_and_LLMs/Module 1 Assingment/`)
 
-## Module 2: Advanced Prompt Engineering and RAG
+## Module 2: Advanced Prompt Engineering, RAG, and Agentic Orchestration
 
 1. **Advanced Prompt Engineering: Reasoning, Acting, and Steering Large Language Models through Prompts**
    - Prompting LLMs with transformers and chat templates
